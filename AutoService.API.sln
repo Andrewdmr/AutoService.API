@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AutoService.API", "AutoService.API\AutoService.API.csproj", "{6898350C-F092-4DB5-95AA-DBD7200923EC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6898350C-F092-4DB5-95AA-DBD7200923EC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6898350C-F092-4DB5-95AA-DBD7200923EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6898350C-F092-4DB5-95AA-DBD7200923EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6898350C-F092-4DB5-95AA-DBD7200923EC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
